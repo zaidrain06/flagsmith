@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.297.0](https://github.com/Flagsmith/flagsmith/compare/v2.296.0...v2.297.0) (2026-12-02)
+
+
+### Features
+
+* **MCP:** List project tags ([#9160](https://github.com/Flagsmith/flagsmith/issues/9160)) ([c1c7d96](https://github.com/Flagsmith/flagsmith/commit/c1c7d96fec3995620545aec169475e782a13b002))
+
+
+### Bug Fixes
+
+* **Audit logs:** Skip creation messages for segment overrides already deleted ([#9171](https://github.com/Flagsmith/flagsmith/issues/9171)) ([7224399](https://github.com/Flagsmith/flagsmith/commit/72243996b13152b220b1a67e1d04aeafcc7e2ab8))
+* **docker:** set FLAGSMITH_FRONTEND_URL in docker-compose.yml ([#9181](https://github.com/Flagsmith/flagsmith/issues/9181)) ([626c400](https://github.com/Flagsmith/flagsmith/commit/626c40030b7bb0f98511bc60869c621a815c8288))
+* **mcp:** serve HTTP statelessly, carrying client info in the session ID ([#9199](https://github.com/Flagsmith/flagsmith/issues/9199)) ([70a1d13](https://github.com/Flagsmith/flagsmith/commit/70a1d13ab26ffd4623ec0aea577314dfafb2926c))
+
 ## [2.296.0](https://github.com/Flagsmith/flagsmith/compare/v2.295.2...v2.296.0) (2026-12-01)
 
 
